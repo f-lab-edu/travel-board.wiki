@@ -104,7 +104,6 @@ Cookie: access_token=JWT_TOKEN
 
 ### 🔖사용자 정보 수정
 - **PUT /api/users**
-![travel-board.png](..%2F..%2FDownloads%2Ftravel-board.png)
 #### Request
 ##### Header
 
