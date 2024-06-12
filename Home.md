@@ -3,7 +3,7 @@
 여행지 추천과 리뷰를 남기는 게시판 입니다.  
 REST API형 서버로 대용량 트래픽에도 견고한 애플리케이션을 만드는데 목적을 두고 개발 중입니다.
 
-## view 
+## View 
 카카오 오븐으로 기본적인 화면 구성을 나타내었습니다.  
 [kakao oven view](https://ovenapp.io/view/cAeItz2pfoYK0XLCZMkbXeF8OKBmG1Ls/)
 
