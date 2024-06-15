@@ -13,4 +13,4 @@ REST API형 서버로 대용량 트래픽에도 견고한 애플리케이션을 
 
 ## DB ERD 
 
-[DB ERD 바로가](https://github.com/f-lab-edu/travel-board/wiki/%F0%9F%93%A2ERD)
+[DB ERD 바로가기](https://github.com/f-lab-edu/travel-board/wiki/%F0%9F%93%A2ERD)
