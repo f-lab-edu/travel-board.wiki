@@ -1,3 +1,3 @@
 # ERD
-![travel-board](https://github.com/f-lab-edu/travel-board/assets/102657974/63312cc5-b941-41b2-8029-1f31f49f53e5)
 
+![travel-board](https://github.com/f-lab-edu/travel-board/assets/102657974/1c355de1-53f5-481b-824f-3a0d62e25125)
