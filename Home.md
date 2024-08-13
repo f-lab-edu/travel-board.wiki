@@ -17,7 +17,7 @@ REST API형 서버로 대용량 트래픽에도 견고한 애플리케이션을 
 
 ## System Architecture
 
-[System Architecture]()
+[System Architecture](https://github.com/f-lab-edu/travel-board/wiki/%F0%9F%93%A2-System-Architecture)
 
 ## Token 인증 및 인가 프로세스
 
