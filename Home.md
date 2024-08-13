@@ -15,6 +15,10 @@ REST API형 서버로 대용량 트래픽에도 견고한 애플리케이션을 
 
 [ERD 바로가기](https://github.com/f-lab-edu/travel-board/wiki/%F0%9F%93%A2-ERD)
 
+## System Architecture
+
+[System Architecture]()
+
 ## Token 인증 및 인가 프로세스
 
 [Token 인증 및 인가 바로가기](https://github.com/f-lab-edu/travel-board/wiki/%F0%9F%93%A2-%08token-%EC%9D%B8%EC%A6%9D,-%EC%9D%B8%EA%B0%80-flow)
