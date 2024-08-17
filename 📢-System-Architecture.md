@@ -24,6 +24,8 @@ master 브랜치에 push 이벤트가 발생하면, 배포를 수행합니다.
 7. create task definition with new image
 8. Deploy to ECS service
 
+---
+
 ## 📌 ECS Service 구성 
 1. `node-middleware-service` : node.js 기반의 미들웨어 서비스
     - task definition : `node-middleware-task`
@@ -46,6 +48,8 @@ master 브랜치에 push 이벤트가 발생하면, 배포를 수행합니다.
         - ALB target group : `springboot-admin-tg`
         - health check : `/api/admin/health`
     - port : 8081
+
+---
 
 ## 📌 Load Balancing
 로드 밸런싱은 기본적으로 ALB가 모든 트래픽의 중심에서 분산을 담당합니다. 
@@ -80,6 +84,8 @@ master 브랜치에 push 이벤트가 발생하면, 배포를 수행합니다.
 3. `springboot-admin-tg` : `springboot-admin-service`의 task를 포함
 
 - 타겟 그룹을 설정해 두면 ALB는 트래픽을 라운드 로빈 방식으로 타겟 그룹에 포함된 ECS task로 트래픽을 자동으로 분산합니다. 
+
+---
 
 ## 📌 DNS 구성 
 Route53을 통해 도메인을 등록하고, ACM을 통해 SSL/TLS 인증서를 발급합니다.
