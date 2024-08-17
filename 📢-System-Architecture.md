@@ -80,3 +80,17 @@ master 브랜치에 push 이벤트가 발생하면, 배포를 수행합니다.
 3. `springboot-admin-tg` : `springboot-admin-service`의 task를 포함
 
 - 타겟 그룹을 설정해 두면 ALB는 트래픽을 라운드 로빈 방식으로 타겟 그룹에 포함된 ECS task로 트래픽을 자동으로 분산합니다. 
+
+## 📌 DNS 구성 
+Route53을 통해 도메인을 등록하고, ACM을 통해 SSL/TLS 인증서를 발급합니다.
+
+- frontend: travel.com
+  - 정적 리소스용 S3 버킷을 생성하고, 정정 웹 사이트 호스팅을 활성화합니다.
+  - route53에서 travel.com Hosted Zone을 생성하고, travel.com 도메인을 등록합니다. 
+  - ACM에서 travel.com 도메인에 대한 SSL/TLS 인증서를 발급합니다.
+  - S3 버킷을 travel.com 도메인에 연결합니다.
+- backend: api.travel.com
+  - ALB를 생성하고, ACM에서 api.travel.com 도메인에 대한 SSL/TLS 인증서를 발급합니다.
+  - route53에서 api.travel.com Hosted Zone을 생성하고, api.travel.com 도메인을 등록합니다.
+  - ALB의 DNS를 api.travel.com 도메인에 연결합니다.
+
