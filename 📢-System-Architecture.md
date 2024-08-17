@@ -87,8 +87,8 @@ Route53을 통해 도메인을 등록하고, ACM을 통해 SSL/TLS 인증서를 
 - frontend: travel.com
   - 정적 리소스용 S3 버킷을 생성하고, 정정 웹 사이트 호스팅을 활성화합니다.
   - route53에서 travel.com Hosted Zone을 생성하고, travel.com 도메인을 등록합니다. 
-  - ACM에서 travel.com 도메인에 대한 SSL/TLS 인증서를 발급합니다.
   - S3 버킷을 travel.com 도메인에 연결합니다.
+  
 - backend: api.travel.com
   - ALB를 생성하고, ACM에서 api.travel.com 도메인에 대한 SSL/TLS 인증서를 발급합니다.
   - route53에서 api.travel.com Hosted Zone을 생성하고, api.travel.com 도메인을 등록합니다.
