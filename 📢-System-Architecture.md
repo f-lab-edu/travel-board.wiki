@@ -62,7 +62,7 @@ master 브랜치에 push 이벤트가 발생하면, 배포를 수행합니다.
 1. `/api/**`로 시작하는 경로는 `springboot-user-service`로 라우팅합니다. 
    - `/api/**`로 시작하더라도 헤더에 `X-Use-Middleware: true`가 포함되어 있는 경우 `node-middleware-service`로 라우팅
 2. `/api/admin/**`로 시작하는 경로는 `springboot-admin-service`로 라우팅합니다.
-3. 그 외 경로(`/`, `/static/*` 등 서버사이드 랜더링, 정적 리소스)는 `node-middleware-service`로 라우팅합니다.
+3. 그 외 경로(`/`, `/sitemap.xml`, `robots.txt` 등 서버사이드 랜더링, 정적 리소스)는 `node-middleware-service`로 라우팅합니다.
 
 ### 미들웨어와 원서버의 상호작용 
 - `node-middleware-service`는 클라이언트와 `springboot-user-service`의 중간에서 요청을 전처리한 후, 필요에 따라 원 서버에 프록시 요청을 전달합니다.
