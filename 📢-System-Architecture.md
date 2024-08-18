@@ -37,14 +37,14 @@ Route53을 통해 도메인을 등록하고, ACM을 통해 SSL/TLS 인증서를 
 ## 📌 CI/CD with Github Actions
 
 ### CI workflow
-- master 브랜치에 대한 PR이 올라오면, PR에 대한 테스트를 수행합니다.
+master 브랜치에 대한 PR이 올라오면, PR에 대한 테스트를 수행합니다.
 
 1. actions checkout
 2. set up JDK
 3. gradle test
 
 ### CD workflow
-- master 브랜치에 push 이벤트가 발생하면, 배포를 수행합니다.
+master 브랜치에 push 이벤트가 발생하면, 배포를 수행합니다.
 
 1. actions checkout
 2. set up JDK
